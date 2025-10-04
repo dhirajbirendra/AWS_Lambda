@@ -121,3 +121,5 @@ out/
 
 # Mac
 .DS_Store
+
+.fake
